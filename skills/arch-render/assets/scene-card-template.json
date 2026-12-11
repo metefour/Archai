@@ -1,0 +1,40 @@
+{
+  "project": "BYC lobby",
+  "program": "3ds Max",
+  "program_version": "",
+  "updated": "2026-12-10",
+  "look": {
+    "engine_look": "Corona",
+    "camera_preset": "Canon editorial interior",
+    "style_reference": "approved lobby render (job id) or client reference (media id)"
+  },
+  "output": { "aspect_ratio": "same as viewport", "preview_resolution": "2k", "final_resolution": "4k" },
+  "model": "nano_banana_3",
+  "shared_materials": {
+    "floor": "large-format light grey honed stone tiles, fine joints"
+  },
+  "material_library": [
+    { "name": "client floor tile", "sample_file": "sample_surface01_floor.png", "real_size": "60 x 120 cm", "finish": "honed" }
+  ],
+  "views": [
+    {
+      "id": "R01_lobby_lounge",
+      "saved_view_or_camera": "R01_lobby_lounge",
+      "input_file": "lobby2_input_2x.png",
+      "input_type": "CAD viewport",
+      "camera_values": null,
+      "setting": "garden courtyard outside",
+      "light": "soft daylight, spots on",
+      "surfaces": [
+        { "no": 1, "name": "Floor", "material": "same as shared floor", "mask": "seg/surfaces/surface_10.png" },
+        { "no": 2, "name": "Feature wall + shelf niche", "material": "pale limestone, honed", "mask": "seg/surfaces/surface_05.png" },
+        { "no": 8, "name": "Armchairs", "material": "cognac leather", "mask": "seg/surfaces/surface_01.png" }
+      ],
+      "approved_render_job": "030b12b8-...",
+      "close_shots": [
+        { "no": 1, "name": "Lounge vignette", "type": "moved closer, slightly from above", "job": "b86bf721-..." }
+      ],
+      "feedback_notes": ["first close-up attempt without frame step did not match the scene"]
+    }
+  ]
+}
