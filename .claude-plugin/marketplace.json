@@ -1,0 +1,13 @@
+{
+  "name": "archai-marketplace",
+  "description": "ArchAI: photoreal architectural renders that keep the design's geometry exact.",
+  "owner": {
+    "name": "Ilham Salmanov"
+  },
+  "plugins": [
+    {
+      "name": "archai",
+      "source": "./"
+    }
+  ]
+}

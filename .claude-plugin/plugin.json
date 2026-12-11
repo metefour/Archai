@@ -1,0 +1,24 @@
+{
+  "name": "archai",
+  "displayName": "ArchAI",
+  "version": "0.1.0",
+  "description": "Photoreal architectural renders from ArchiCAD, 3ds Max, SketchUp, AutoCAD and other model views, plans and existing renders, keeping the design's geometry exact. Numbered surface recognition, guided material questions, enhance mode, material options A/B/C, own material samples, reference matching, cinematic film stills and close shots. Renders with Higgsfield (Nano Banana 3) or with Gemini through Claude in Chrome.",
+  "author": {
+    "name": "Ilham Salmanov"
+  },
+  "homepage": "https://github.com/metefour/Archai",
+  "repository": "https://github.com/metefour/Archai",
+  "license": "MIT",
+  "keywords": [
+    "architecture",
+    "rendering",
+    "archicad",
+    "3ds-max",
+    "sketchup",
+    "autocad",
+    "interior-design",
+    "visualization",
+    "higgsfield",
+    "gemini"
+  ]
+}
